@@ -3,6 +3,7 @@ import { AnimatePresence, motion } from 'motion/react';
 import type { VehicleSize } from '@/src/types/carsberg';
 import { STUDIO_EASE } from '@/src/components/shared/MotionPrimitives';
 import { useCockpit } from '@/src/context/CockpitContext';
+import { assetUrl } from '@/src/lib/assetUrl';
 import { cn } from '@/src/lib/utils';
 
 interface CarSilhouetteSwitcherProps {
@@ -13,57 +14,28 @@ interface CarSilhouetteSwitcherProps {
 const SILHOUETTES: Record<
   VehicleSize,
   {
-    bodyPath: string;
-    glassPath: string;
-    frontWheelX: number;
-    rearWheelX: number;
-    wheelR: number;
-    wheelY: number;
+    imageSrc: string;
     examples: string;
     clearanceNote: string;
   }
 > = {
   Hatchback: {
-    bodyPath:
-      'M58 98 L68 62 Q82 44 128 43 L194 43 Q226 45 248 66 L284 72 Q296 76 296 98 Z',
-    glassPath: 'M92 64 L112 49 L190 49 Q214 51 232 65 Z',
-    rearWheelX: 108,
-    frontWheelX: 250,
-    wheelR: 18,
-    wheelY: 98,
+    imageSrc: assetUrl('/assets/vehicles/hatchback.png'),
     examples: 'Swift, Baleno, i20, Polo, Mini Cooper',
     clearanceNote: 'Compact Bay Tier',
   },
   Sedan: {
-    bodyPath:
-      'M34 98 L44 68 L84 62 Q108 42 152 41 L206 41 Q236 44 260 66 L306 72 Q320 76 320 98 Z',
-    glassPath: 'M102 64 Q122 47 154 47 L202 47 Q226 49 246 65 Z',
-    rearWheelX: 98,
-    frontWheelX: 268,
-    wheelR: 18,
-    wheelY: 98,
+    imageSrc: assetUrl('/assets/vehicles/sedan.png'),
     examples: 'City, Virtus, Slavia, Verna, Camry',
     clearanceNote: 'Executive Bay Tier',
   },
   SUV: {
-    bodyPath:
-      'M40 96 L46 48 Q56 34 92 34 L214 34 Q240 36 258 60 L306 64 Q320 68 320 96 Z',
-    glassPath: 'M64 58 L74 41 L210 41 Q230 43 244 59 Z',
-    rearWheelX: 98,
-    frontWheelX: 266,
-    wheelR: 21,
-    wheelY: 96,
+    imageSrc: assetUrl('/assets/vehicles/suv.png'),
     examples: 'Creta, XUV700, Harrier, Fortuner, Compass',
     clearanceNote: 'High-Roof Bay Tier',
   },
   Luxury: {
-    bodyPath:
-      'M26 98 L36 72 L78 66 Q114 44 166 43 L218 43 Q250 47 272 67 L322 72 Q336 76 334 98 Z',
-    glassPath: 'M104 66 Q130 49 168 49 L214 49 Q238 51 258 66 Z',
-    rearWheelX: 94,
-    frontWheelX: 278,
-    wheelR: 19,
-    wheelY: 98,
+    imageSrc: assetUrl('/assets/vehicles/luxury.png'),
     examples: 'BMW, Mercedes-Benz, Audi, Porsche, Volvo',
     clearanceNote: 'Flagship Studio Tier',
   },
@@ -152,90 +124,31 @@ export function CarSilhouetteSwitcher({
           <AnimatePresence mode="wait">
             <motion.div
               key={selectedSize}
-              initial={{ opacity: 0, x: -36 }}
+              initial={{ opacity: 0, x: 36 }}
               animate={{ opacity: 1, x: 0 }}
-              exit={{ opacity: 0, x: 36 }}
+              exit={{ opacity: 0, x: -36 }}
               transition={{ duration: 0.34, ease: STUDIO_EASE }}
-              className="flex flex-col items-center"
+              className="relative flex flex-col items-center"
             >
-              <svg
-                viewBox="0 0 360 126"
-                className="w-full max-w-[410px] h-auto"
-                fill="none"
-                xmlns="http://www.w3.org/2000/svg"
-                role="img"
-                aria-label={`${selectedSize} vehicle profile in detailing bay`}
-              >
-                {/* Ground Shadow */}
-                <ellipse cx="180" cy="116" rx="146" ry="5" fill="rgba(0,0,0,0.85)" />
-
-                {/* Sculpted Body */}
-                <path
-                  d={active.bodyPath}
-                  fill="#191E28"
-                  stroke="rgba(255,255,255,0.28)"
-                  strokeWidth="1.6"
+              <div className="relative w-full max-w-[440px]">
+                {/* Subtle Ambient Bay Floor Glow */}
+                <div
+                  aria-hidden="true"
+                  className="pointer-events-none absolute bottom-[6px] left-1/2 -translate-x-1/2 h-4 w-[82%] rounded-full blur-xl opacity-35"
+                  style={{ backgroundColor: driveModeConfig.ambientHex }}
                 />
 
-                {/* Glasshouse */}
-                <path
-                  d={active.glassPath}
-                  fill="#0A0C10"
-                  stroke={driveModeConfig.ambientHex}
-                  strokeOpacity="0.55"
-                  strokeWidth="1.2"
+                <img
+                  src={active.imageSrc}
+                  alt={`${selectedSize} vehicle profile in detailing bay`}
+                  width={940}
+                  height={374}
+                  draggable={false}
+                  className="relative z-10 block w-full h-auto select-none pointer-events-none drop-shadow-[0_4px_18px_rgba(0,0,0,0.65)]"
                 />
+              </div>
 
-                {/* Headlight & Taillight Accents */}
-                <rect x="304" y="79" width="14" height="4" rx="2" fill="#FFFFFF" />
-                <rect x="42" y="76" width="12" height="4" rx="2" fill="#E68D33" />
-
-                {/* Rotating Alloy Wheels */}
-                {[active.rearWheelX, active.frontWheelX].map((cx) => (
-                  <motion.g
-                    key={cx}
-                    initial={{ rotate: -140 }}
-                    animate={{ rotate: 0 }}
-                    transition={{ duration: 0.45, ease: STUDIO_EASE }}
-                    style={{ transformOrigin: `${cx}px ${active.wheelY}px` }}
-                  >
-                    <circle
-                      cx={cx}
-                      cy={active.wheelY}
-                      r={active.wheelR}
-                      fill="#0B0D10"
-                      stroke="#9BA3B0"
-                      strokeWidth="2.5"
-                    />
-                    <circle
-                      cx={cx}
-                      cy={active.wheelY}
-                      r={active.wheelR * 0.56}
-                      fill="#1B2028"
-                      stroke="rgba(255,255,255,0.25)"
-                      strokeWidth="1"
-                    />
-                    <line
-                      x1={cx - 8}
-                      y1={active.wheelY}
-                      x2={cx + 8}
-                      y2={active.wheelY}
-                      stroke="#EDB635"
-                      strokeWidth="1.5"
-                    />
-                    <line
-                      x1={cx}
-                      y1={active.wheelY - 8}
-                      x2={cx}
-                      y2={active.wheelY + 8}
-                      stroke="#EDB635"
-                      strokeWidth="1.5"
-                    />
-                  </motion.g>
-                ))}
-              </svg>
-
-              <div className="mt-1 flex items-center gap-2 text-xs font-mono-num text-[#9BA3B0]">
+              <div className="mt-2 flex items-center gap-2 text-xs font-mono-num text-[#9BA3B0]">
                 <span className="text-white font-semibold">{selectedSize}</span>
                 <span aria-hidden="true">·</span>
                 <span>{active.clearanceNote}</span>
