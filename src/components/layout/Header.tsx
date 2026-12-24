@@ -56,11 +56,15 @@ export function Header() {
         {/* Zone 1: Single-element brand wordmark */}
         <Link
           to="/"
-          className="font-display text-xl font-extrabold tracking-[0.06em] text-white whitespace-nowrap shrink-0 flex items-center gap-1.5 hover:opacity-90 transition-opacity"
+          className="font-display text-xl font-extrabold tracking-[0.06em] text-white whitespace-nowrap shrink-0 flex items-center gap-2 hover:opacity-90 transition-opacity"
           aria-label="CARSBERG Home"
         >
+          <img
+            src="/assets/carsberg-logo-mark.png"
+            alt=""
+            className="h-8 w-auto object-contain shrink-0 brightness-125"
+          />
           <span>CARSBERG</span>
-          <span className="h-1.5 w-1.5 rounded-full bg-[#1B897E] translate-y-[1px]" aria-hidden="true" />
         </Link>
 
         {/* Zone 2: Clean single-line navigation links */}
@@ -145,9 +149,13 @@ export function Header() {
         styles={{ wrapper: { maxWidth: 320, width: '86vw' }, body: { padding: '20px 20px 28px' } }}
         closeIcon={<X className="h-5 w-5 text-[#9BA3B0]" />}
         title={
-          <span className="font-display text-lg font-extrabold tracking-[0.06em] text-white flex items-center gap-1.5">
+          <span className="font-display text-lg font-extrabold tracking-[0.06em] text-white flex items-center gap-2">
+            <img
+              src="/assets/carsberg-logo-mark.png"
+              alt=""
+              className="h-7 w-auto object-contain shrink-0 brightness-125"
+            />
             CARSBERG
-            <span className="h-1.5 w-1.5 rounded-full bg-[#1B897E]" aria-hidden="true" />
           </span>
         }
       >

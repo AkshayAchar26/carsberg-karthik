@@ -214,8 +214,8 @@ export function HomePage() {
               const fillFraction = [0.78, 0.92, 0.98, 0.85][idx] ?? 0.85;
               const radius = 15;
               const circumference = 2 * Math.PI * radius;
-              return (
-                <div key={stat.label} className="flex items-center gap-2.5 min-w-0">
+              const statContent = (
+                <>
                   <div className="relative hidden sm:flex h-9 w-9 shrink-0 items-center justify-center">
                     <svg viewBox="0 0 36 36" className="h-9 w-9 -rotate-90" aria-hidden="true">
                       <circle
@@ -256,6 +256,22 @@ export function HomePage() {
                       {stat.context}
                     </div>
                   </div>
+                </>
+              );
+
+              return stat.label === 'Google Rating' ? (
+                <a
+                  key={stat.label}
+                  href={studioData.socials.googleReviews}
+                  target="_blank"
+                  rel="noopener noreferrer"
+                  className="flex items-center gap-2.5 min-w-0 hover:opacity-85 transition-opacity"
+                >
+                  {statContent}
+                </a>
+              ) : (
+                <div key={stat.label} className="flex items-center gap-2.5 min-w-0">
+                  {statContent}
                 </div>
               );
             })}
