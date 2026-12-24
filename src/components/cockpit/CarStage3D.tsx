@@ -20,6 +20,7 @@ import {
 } from '@/src/three/buildDetailingStudio';
 import { sampleCameraChoreography } from '@/src/three/cameraChoreography';
 import { SafeImage } from '@/src/components/shared/SafeImage';
+import { assetUrl } from '@/src/lib/assetUrl';
 
 // Pre-allocated module-level scratch vectors to guarantee zero GC in render loop
 const _targetCamPos = new THREE.Vector3();
@@ -276,7 +277,7 @@ export function CarStage3D({ onChapterChange }: CarStage3DProps) {
     setLoadPct(0);
 
     loadCarModel({
-      modelUrl: '/models/car.glb',
+      modelUrl: assetUrl('/models/car.glb'),
       isMobileOrLowEnd: isLowEnd,
       isSoftwareGl,
       maxAnisotropy: maxAniso,

@@ -3,6 +3,7 @@ import { RGBELoader } from 'three/examples/jsm/loaders/RGBELoader.js';
 import { Reflector } from 'three/examples/jsm/objects/Reflector.js';
 import { RectAreaLightUniformsLib } from 'three/examples/jsm/lights/RectAreaLightUniformsLib.js';
 import { createDetailingStudioEnvMap } from '@/src/three/proceduralTextures';
+import { assetUrl } from '@/src/lib/assetUrl';
 
 export interface StudioRig {
   group: THREE.Group;
@@ -132,7 +133,7 @@ export function loadStudioEnvironment(
 
   const rgbeLoader = new RGBELoader();
   rgbeLoader.load(
-    '/hdri/studio.hdr',
+    assetUrl('/hdri/studio.hdr'),
     (hdrTex) => {
       if (cancelled) {
         hdrTex.dispose();

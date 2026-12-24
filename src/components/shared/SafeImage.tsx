@@ -1,5 +1,6 @@
 import React, { useState } from 'react';
 import { CarFront } from 'lucide-react';
+import { assetUrl } from '@/src/lib/assetUrl';
 import { cn } from '@/src/lib/utils';
 
 interface SafeImageProps extends React.ImgHTMLAttributes<HTMLImageElement> {
@@ -18,8 +19,10 @@ export function SafeImage({
 }: SafeImageProps) {
   const [failed, setFailed] = useState(false);
   const [loaded, setLoaded] = useState(false);
+  const resolvedSrc =
+    src?.startsWith('/') && !src.startsWith('//') ? assetUrl(src) : src;
 
-  if (failed || !src) {
+  if (failed || !resolvedSrc) {
     return (
       <div
         role="img"
@@ -40,7 +43,7 @@ export function SafeImage({
 
   return (
     <img
-      src={src}
+      src={resolvedSrc}
       alt={alt}
       referrerPolicy="no-referrer"
       onLoad={() => setLoaded(true)}

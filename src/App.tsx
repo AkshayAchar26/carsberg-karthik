@@ -28,7 +28,7 @@ export default function App() {
         <CockpitProvider>
           <CallModalProvider>
             <QuoteModalProvider>
-              <BrowserRouter>
+              <BrowserRouter basename={import.meta.env.BASE_URL}>
                 <CarEntrySequence />
                 <Routes>
                   <Route element={<MainLayout />}>
