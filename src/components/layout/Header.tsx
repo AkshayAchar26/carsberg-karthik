@@ -81,7 +81,7 @@ export function Header() {
                 to={item.to}
                 className={cn(
                   'relative py-2 text-sm font-medium whitespace-nowrap shrink-0 transition-colors duration-150',
-                  active ? 'text-white' : 'text-[#9BA3B0] hover:text-white'
+                  active ? 'text-[#E68D33]' : 'text-[#9BA3B0] hover:text-white'
                 )}
               >
                 {item.label}
@@ -172,7 +172,7 @@ export function Header() {
                   className={cn(
                     'flex items-center justify-between rounded-[8px] px-3.5 py-3 text-base font-medium transition-colors',
                     active
-                      ? 'bg-[#1B897E]/15 text-white'
+                      ? 'bg-[#1B897E]/15 text-[#E68D33]'
                       : 'text-[#9BA3B0] hover:bg-white/[0.05] hover:text-white'
                   )}
                 >
@@ -187,7 +187,7 @@ export function Header() {
               className={cn(
                 'flex items-center justify-between rounded-[8px] px-3.5 py-3 text-base font-medium transition-colors',
                 isActive('/faq')
-                  ? 'bg-[#1B897E]/15 text-white'
+                  ? 'bg-[#1B897E]/15 text-[#E68D33]'
                   : 'text-[#9BA3B0] hover:bg-white/[0.05] hover:text-white'
               )}
             >
