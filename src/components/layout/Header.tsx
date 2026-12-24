@@ -8,6 +8,7 @@ import { useCockpit } from '@/src/context/CockpitContext';
 import { useCallModal } from '@/src/context/CallModalContext';
 import { BookButton } from '@/src/components/shared/BookButton';
 import { Button } from '@/src/components/ui/button';
+import { assetUrl } from '@/src/lib/assetUrl';
 import { cn } from '@/src/lib/utils';
 
 const NAV_LINKS = [
@@ -60,7 +61,7 @@ export function Header() {
           aria-label="CARSBERG Home"
         >
           <img
-            src="/assets/carsberg-logo-mark.png"
+            src={assetUrl('/assets/carsberg-logo-mark.png')}
             alt=""
             className="h-8 w-auto object-contain shrink-0 brightness-125"
           />
