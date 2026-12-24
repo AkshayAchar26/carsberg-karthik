@@ -1,6 +1,6 @@
 import React, { useMemo, useState } from 'react';
 import { Link } from 'react-router-dom';
-import { Rate, Segmented, Steps } from 'antd';
+import { Segmented, Steps } from 'antd';
 import {
   ArrowRight,
   ChevronLeft,
@@ -25,14 +25,12 @@ import servicesRaw from '@/src/data/services.json';
 import productsRaw from '@/src/data/products.json';
 import offersRaw from '@/src/data/offers.json';
 import galleryRaw from '@/src/data/gallery.json';
-import testimonialsRaw from '@/src/data/testimonials.json';
 import type {
   BeforeAfterItem,
   OfferItem,
   ProductItem,
   ServiceCategory,
   ServiceItem,
-  TestimonialItem,
   VehicleSize,
 } from '@/src/types/carsberg';
 import { useSeo } from '@/src/hooks/useSeo';
@@ -54,7 +52,6 @@ const services = servicesRaw as ServiceItem[];
 const products = productsRaw as ProductItem[];
 const offers = offersRaw as OfferItem[];
 const beforeAfterItems = galleryRaw.beforeAfter as BeforeAfterItem[];
-const testimonials = testimonialsRaw as TestimonialItem[];
 
 const CATEGORY_TILES: {
   name: ServiceCategory;
@@ -120,7 +117,6 @@ export function HomePage() {
 
   const [selectedSize, setSelectedSize] = useState<VehicleSize>('Sedan');
   const [activeStep, setActiveStep] = useState(0);
-  const [testimonialIdx, setTestimonialIdx] = useState(0);
   const [inspectProduct, setInspectProduct] = useState<ProductItem | null>(null);
   const [featuredPage, setFeaturedPage] = useState(0);
 
@@ -144,15 +140,6 @@ export function HomePage() {
   }, [featuredServices, featuredPage]);
 
   const totalFeaturedPages = Math.max(1, Math.ceil(featuredServices.length / 3));
-  const currentTestimonial = testimonials[testimonialIdx] || testimonials[0];
-
-  const handlePrevTestimonial = () => {
-    setTestimonialIdx((prev) => (prev - 1 + testimonials.length) % testimonials.length);
-  };
-
-  const handleNextTestimonial = () => {
-    setTestimonialIdx((prev) => (prev + 1) % testimonials.length);
-  };
 
   const jumpToChapter = (chapterId: string) => {
     const el = document.getElementById(`chapter-${chapterId}`);
@@ -325,7 +312,7 @@ export function HomePage() {
                 )}
               >
                 <Layers className="h-3.5 w-3.5 text-[#EDB635]" aria-hidden="true" />
-                <span>{shieldExploded ? 'Hide 3D PPF Shield' : 'Explode 3D PPF Shield'}</span>
+                <span>{shieldExploded ? 'Hide 3D PPF Shield' : 'Explore 3D PPF Shield'}</span>
               </button>
 
               <span className="text-white/30" aria-hidden="true">|</span>
@@ -901,108 +888,11 @@ export function HomePage() {
           </FadeInView>
         </div>
 
-        {/* Testimonials + About Story */}
+        {/* About Story */}
         <div className="bg-[#0D1210]/68 border-t border-white/[0.12] py-16 lg:py-20">
           <div className="mx-auto max-w-[1200px] px-4 sm:px-6 space-y-20">
-            {/* Verified Mysuru Owner Testimonials */}
-            <div>
-              <div className="flex flex-col sm:flex-row sm:items-end justify-between gap-4 mb-8">
-                <div className="space-y-2">
-                  <div className="text-xs font-semibold text-[#8CB7AE]">Verified Mysuru Owners</div>
-                  <h2 className="font-display text-2xl sm:text-3xl font-bold text-white">
-                    What Car Owners Say
-                  </h2>
-                </div>
-
-                <div className="flex items-center gap-2">
-                  <Button
-                    type="button"
-                    variant="outline"
-                    size="icon"
-                    onClick={handlePrevTestimonial}
-                    aria-label="Previous customer testimonial"
-                  >
-                    <ChevronLeft className="h-4 w-4" aria-hidden="true" />
-                  </Button>
-                  <Button
-                    type="button"
-                    variant="outline"
-                    size="icon"
-                    onClick={handleNextTestimonial}
-                    aria-label="Next customer testimonial"
-                  >
-                    <ChevronRight className="h-4 w-4" aria-hidden="true" />
-                  </Button>
-                </div>
-              </div>
-
-              <div className="surface-gloss rounded-[12px] p-6 sm:p-10">
-                <AnimatePresence mode="wait">
-                  <motion.div
-                    key={currentTestimonial.id}
-                    initial={{ opacity: 0, y: 10 }}
-                    animate={{ opacity: 1, y: 0 }}
-                    exit={{ opacity: 0, y: -10 }}
-                    transition={{ duration: 0.24, ease: STUDIO_EASE }}
-                    className="grid grid-cols-1 lg:grid-cols-12 gap-8 items-center"
-                  >
-                    <div className="lg:col-span-8 space-y-5">
-                      <Rate disabled value={currentTestimonial.rating} className="text-sm" />
-                      <blockquote className="font-display text-xl sm:text-2xl font-bold text-white leading-snug">
-                        “{currentTestimonial.shortDescription}”
-                      </blockquote>
-                      <p className="text-sm sm:text-base text-[#9BA3B0] leading-relaxed">
-                        {currentTestimonial.description}
-                      </p>
-                    </div>
-
-                    <div className="lg:col-span-4 lg:border-l lg:border-white/[0.08] lg:pl-8 space-y-3">
-                      <div>
-                        <div className="font-display text-base font-bold text-white">
-                          {currentTestimonial.customerName}
-                        </div>
-                        <div className="text-xs text-[#9BA3B0]">{currentTestimonial.neighborhood}</div>
-                      </div>
-                      <div className="pt-2 space-y-1 text-xs">
-                        <div className="text-[#D1D5DB] font-semibold">
-                          {currentTestimonial.carModel}
-                        </div>
-                        <div className="text-[#8CB7AE]">{currentTestimonial.serviceTaken}</div>
-                        <div className="text-[#9BA3B0]">
-                          Outcome: {currentTestimonial.outcome}
-                        </div>
-                        <div className="font-mono-num text-[#6B7280] pt-1">
-                          {formatIndianDate(currentTestimonial.date)}
-                        </div>
-                      </div>
-                    </div>
-                  </motion.div>
-                </AnimatePresence>
-
-                <div className="mt-8 pt-5 border-t border-white/[0.06] flex items-center justify-between">
-                  <div className="flex items-center gap-2">
-                    {testimonials.map((t, idx) => (
-                      <button
-                        key={t.id}
-                        type="button"
-                        onClick={() => setTestimonialIdx(idx)}
-                        aria-label={`View review by ${t.customerName}`}
-                        className={cn(
-                          'h-1.5 rounded-full transition-all duration-200 cursor-pointer',
-                          idx === testimonialIdx ? 'w-8 bg-[#1B897E]' : 'w-2 bg-white/20 hover:bg-white/40'
-                        )}
-                      />
-                    ))}
-                  </div>
-                  <span className="font-mono-num text-xs text-[#9BA3B0]">
-                    {String(testimonialIdx + 1).padStart(2, '0')} / {String(testimonials.length).padStart(2, '0')}
-                  </span>
-                </div>
-              </div>
-            </div>
-
             {/* About Snippet */}
-            <div className="pt-8 border-t border-white/[0.06] grid grid-cols-1 lg:grid-cols-12 gap-8 lg:gap-12 items-stretch">
+            <div className="grid grid-cols-1 lg:grid-cols-12 gap-8 lg:gap-12 items-stretch">
               <FadeInView className="lg:col-span-6">
                 <div className="h-full min-h-[300px] overflow-hidden rounded-[12px] border border-white/[0.08]">
                   <SafeImage
