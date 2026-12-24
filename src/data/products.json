@@ -1,0 +1,62 @@
+[
+  {
+    "id": "prd-fabve",
+    "category": "Microfiber & Tools",
+    "name": "Fabvé",
+    "slug": "fabve-microfiber-kit",
+    "shortDescription": "Microfiber kit, comes with 3 cloths for Glass, Interior & Exterior.",
+    "description": "Purpose-sorted 3-cloth microfiber kit designed for swirl-free home maintenance. Each ultra-soft cloth is dedicated to a separate zone—Glass, Interior, and Exterior—so cross-contamination and micro-marring never happen between studio visits.",
+    "images": [
+      "/src/assets/images/product_detailing_kit_1795794200109.jpg",
+      "/src/assets/images/service_paint_correction_1795794199595.jpg"
+    ],
+    "priceFrom": 999,
+    "priceBySize": null,
+    "requiresInspection": false,
+    "duration": "3 dedicated cloths",
+    "volume": "40 × 40 cm (Pack of 3)",
+    "inStock": true,
+    "stockLabel": "In stock",
+    "isActive": true,
+    "isFeatured": true,
+    "highlights": [
+      "3 colour-coded cloths for Glass, Interior & Exterior",
+      "Soft lint-free weave prevents clearcoat wash swirls",
+      "Safe for ceramic-coated, PPF, and factory gloss paint"
+    ],
+    "howToUse": [
+      "Keep each cloth assigned strictly to its marked surface (Glass, Interior, or Exterior).",
+      "Hand or machine wash separately with liquid detergent—never use fabric softener, and air dry in shade."
+    ]
+  },
+  {
+    "id": "prd-clarve",
+    "category": "Wash & Foam",
+    "name": "Clarvé",
+    "slug": "clarve-windshield-fluid",
+    "shortDescription": "Windshield fluid that removes road grime, dirt and bird droppings.",
+    "description": "Formulated for Mysuru city commutes and highway drives, Clarvé clears stubborn road grime, dried dust film, and bird droppings from your windshield without smearing or hazing under night glare.",
+    "images": [
+      "/src/assets/images/product_detailing_kit_1795794200109.jpg",
+      "/src/assets/images/service_exterior_wash_1795794196857.jpg"
+    ],
+    "priceFrom": 1199,
+    "priceBySize": null,
+    "requiresInspection": false,
+    "duration": "Streak-free clarity",
+    "volume": "500 ml",
+    "inStock": true,
+    "stockLabel": "In stock",
+    "isActive": true,
+    "isFeatured": true,
+    "highlights": [
+      "Cuts quickly through road grime, bug splatter, and bird droppings",
+      "Streak-free wipe-off minimizes wiper chatter and night glare",
+      "Safe on hydrophobic glass coatings and rubber wiper blades"
+    ],
+    "howToUse": [
+      "Mix into your windshield washer reservoir or mist lightly onto cool exterior glass as advised by our studio counter.",
+      "Wipe with a clean glass microfiber cloth for crystal-clear night visibility."
+    ]
+  }
+]

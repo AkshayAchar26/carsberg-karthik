@@ -1,0 +1,479 @@
+[
+  {
+    "id": "srv-001",
+    "category": "Car Wash",
+    "name": "Signature Snow-Foam Wash",
+    "slug": "signature-snow-foam-wash",
+    "shortDescription": "pH-neutral pre-wash snow foam, 3-step manual pressure wash, alloy barrel cleaning, and scratch-free forced-air drying.",
+    "description": "Designed to clean without inflicting wash swirls. We pre-soak every panel in thick pH-neutral snow foam to encapsulate Mysuru highway dust before touching the paint with ultra-plush wash mitts and purified RO water.",
+    "images": [
+      "/src/assets/images/service_exterior_wash_1795794196857.jpg",
+      "/src/assets/images/ceramic_maintenance_bay_1795804938218.jpg"
+    ],
+    "priceFrom": 399,
+    "priceBySize": {
+      "Hatchback": 399,
+      "Sedan": 499,
+      "SUV": 599,
+      "Luxury": 699
+    },
+    "requiresInspection": false,
+    "duration": "30–45 mins",
+    "isActive": true,
+    "isFeatured": true,
+    "tier": "Essential",
+    "included": [
+      "pH-neutral thick snow-foam pre-wash soak",
+      "3-step pressure water & microfiber manual wash",
+      "Wheel arches, alloy faces, and tyre degreasing",
+      "Door jambs and fuel-lid soft brush cleaning",
+      "Touchless warm air blower + 600 GSM towel dry",
+      "Quick interior vacuuming, dashboard dusting, and streak-free glass wipe",
+      "Non-greasy satin dashboard & tyre dressing"
+    ],
+    "process": [
+      { "title": "Underbody & Pre-Rinse", "description": "Low-pressure RO water rinse loosens grit from wheel wells and lower sills." },
+      { "title": "Snow-Foam Dwell", "description": "Thick pH-neutral foam blankets the vehicle for 6 minutes to lift road film safely." },
+      { "title": "Contact Hand Wash", "description": "Panel-by-panel wash from top to bottom using dedicated upper and lower wash mitts." },
+      { "title": "Air Dry & Finishing", "description": "Filtered air blowers expel trapped water from emblems and mirrors, followed by satin tyre conditioning." }
+    ],
+    "benefits": [
+      "Safe on existing ceramic coatings, waxes, and PPF",
+      "Purified water leaves zero hard-water mineral spots"
+    ],
+    "conditions": [
+      "Excessive mud, tar, or concrete splatter may require a decontamination add-on.",
+      "Please remove valuables from gloveboxes and door pockets prior to drop-off."
+    ],
+    "faqs": [
+      { "question": "Is this wash safe for ceramic-coated cars?", "answer": "Yes. Our shampoo is 100% pH-neutral and free of waxes or gloss enhancers that clog ceramic hydrophobic properties." },
+      { "question": "How long should I wait in the studio?", "answer": "Most hatchbacks and sedans finish in 30–45 minutes. You are welcome to relax in our customer waiting lounge." }
+    ]
+  },
+  {
+    "id": "srv-003",
+    "category": "Interior Detailing",
+    "name": "Complete Cabin Restoration & Steam Sanitization",
+    "slug": "complete-cabin-restoration",
+    "shortDescription": "Dry-steam sanitization, leather deep conditioning, fabric extraction, AC vent sterilization, and matte UV dressing.",
+    "description": "A factory-fresh cabin experience free from oily silicone shine. We extract deeply trapped stains from carpets and headliners, gently nourish leather bolsters to a factory matte finish, and sanitize high-touch surfaces with 160°C dry steam.",
+    "images": [
+      "/src/assets/images/service_interior_detailing_1795794194224.jpg",
+      "/src/assets/images/cockpit_driver_entry_1795796506483.jpg"
+    ],
+    "priceFrom": 3499,
+    "priceBySize": {
+      "Hatchback": 3499,
+      "Sedan": 3999,
+      "SUV": 4999,
+      "Luxury": 5999
+    },
+    "requiresInspection": false,
+    "duration": "4–5 hours",
+    "isActive": true,
+    "isFeatured": true,
+    "tier": "Premium",
+    "included": [
+      "Complete dry vacuuming including seat rails and spare-wheel bay",
+      "Dry-steam sanitizations of AC vents, switchgear, and steering wheel",
+      "Deep hot-water extraction for fabric seats, carpets, and boot mats",
+      "pH-neutral leather cleansing and matte nourishment balm",
+      "Roof liner gentle stain lifting without adhesive sagging",
+      "Anti-static matte UV protection for dashboard and door cards",
+      "Odour-neutralizing ozone cabin refresh"
+    ],
+    "process": [
+      { "title": "Dry Extraction & Blowout", "description": "Compressed air and crevice tools pull sand and crumbs out from under seat tracks." },
+      { "title": "Enzyme Treatment", "description": "Chemical-free steam and enzyme care loosen grime in vents, cupholders, and stitching seams." },
+      { "title": "Upholstery & Leather Care", "description": "Fabric receives low-moisture extraction; leather is cleaned with horsehair brushes and conditioned." },
+      { "title": "UV Finish & Ozone Cure", "description": "Factory-matte protectants finish trim, followed by odor neutralization." }
+    ],
+    "benefits": [
+      "Removes allergens, food spills, coffee marks, and monsoon damp smells",
+      "Leaves zero greasy shine or slippery steering surfaces",
+      "Extends leather lifespan by preventing cracking under Karnataka heat"
+    ],
+    "conditions": [
+      "Price may vary based on inspection for heavy soiling, severe pet hair, or flood moisture.",
+      "Allow 2 hours post-delivery with windows slightly vented if heavy fabric extraction is performed."
+    ],
+    "faqs": [
+      { "question": "Will my leather seats look shiny or slippery?", "answer": "Never. Properly clean leather is naturally matte and supple. We use matte OEM-grade leather balms." },
+      { "question": "Can you remove coffee or turmeric stains from beige seats?", "answer": "We achieve 85–95% removal on most organic stains depending on how long the spill has set." }
+    ]
+  },
+  {
+    "id": "srv-004",
+    "category": "Interior Detailing",
+    "name": "Leather Conditioning & Interior Ceramic Shield",
+    "slug": "leather-ceramic-shield",
+    "shortDescription": "Specialized Nappa and vegan leather deep clean topped with abrasion-resistant interior ceramic coating.",
+    "description": "Tailored for new cars and light beige or tan cabins. After deep pore cleansing, we coat seats, steering wheel, and bolsters with a breathable ceramic shield that blocks denim dye transfer and liquid spills.",
+    "images": [
+      "/src/assets/images/tan_leather_ceramic_1795804937097.jpg",
+      "/src/assets/images/service_interior_detailing_1795794194224.jpg"
+    ],
+    "priceFrom": 6499,
+    "priceBySize": {
+      "Hatchback": 6499,
+      "Sedan": 7499,
+      "SUV": 8999,
+      "Luxury": 10999
+    },
+    "requiresInspection": false,
+    "duration": "5–6 hours",
+    "isActive": true,
+    "isFeatured": false,
+    "warranty": "Based on Protection Plan",
+    "tier": "Signature",
+    "included": [
+      "Gentle foaming leather cleanser across all seats and headrests",
+      "2 layers of breathable matte Leather Ceramic Guard",
+      "Fabric carpet hydrophobic stain-repellent coating",
+      "Piano-black trim swirl reduction and micro-sealant"
+    ],
+    "process": [
+      { "title": "Pore Cleansing", "description": "Soft horsehair agitation lifts body oils and factory release agents from leather grain." },
+      { "title": "Solvent Prep Wipe", "description": "Prepares surfaces for strong molecular bonding without drying out hides." },
+      { "title": "Ceramic Shield Application", "description": "Even cross-hatch application across bolsters, cushions, and armrests." },
+      { "title": "Controlled Flash Cure", "description": "Ambient studio curing ensures a completely dry, non-tacky tactile finish." }
+    ],
+    "benefits": [
+      "Prevents blue jeans dye transfer on white, cream, and tan leather",
+      "Repels accidental tea, coffee, and water spills for effortless wipe-off",
+      "Preserves natural breathability of ventilated perforated seats"
+    ],
+    "conditions": [
+      "Do not sit on coated seats for 4 hours post-application (included in studio time).",
+      "Does not repair already torn or cracked leather panels."
+    ],
+    "faqs": [
+      { "question": "Does it block seat ventilation holes?", "answer": "No. The nano-layer bonds microscopically to leather fibers without sealing perforations." }
+    ]
+  },
+  {
+    "id": "srv-005",
+    "category": "Exterior Detailing",
+    "name": "Multi-Stage Paint Correction & Gloss Enhancement",
+    "slug": "multi-stage-paint-correction",
+    "shortDescription": "3-stage machine compounding and jewelling polish to eliminate up to 85% of swirl marks, haze, and oxidation.",
+    "description": "True gloss comes from flat, optically clear paint—not temporary wax fillers. Using digital paint-depth readings and multi-stage dual-action polishing with ShineMate equipment, we level wash swirls, hard-water etching, and micro-scratches to reveal deep liquid reflection.",
+    "images": [
+      "/src/assets/images/service_paint_correction_1795794199595.jpg",
+      "/src/assets/images/hero_carsberg_studio_1795794192849.jpg"
+    ],
+    "priceFrom": 4999,
+    "priceBySize": {
+      "Hatchback": 4999,
+      "Sedan": 5999,
+      "SUV": 6999,
+      "Luxury": 7999
+    },
+    "requiresInspection": false,
+    "duration": "1–1.5 days",
+    "isActive": true,
+    "isFeatured": true,
+    "tier": "Premium",
+    "included": [
+      "Full snow-foam wash and 2-step iron & clay decontamination",
+      "Digital paint thickness inspection per panel",
+      "Stage 1 Masking and preparation",
+      "Stage 2 medium-cut compounding to remove swirl marks and light scratches",
+      "Stage 3 ultra-fine jewelling polish for showroom optical clarity",
+      "IPA panel wipe to verify true defect removal",
+      "6-month polymer sealant protection",
+      "Exterior plastic trim restoration & water scale removal"
+    ],
+    "process": [
+      { "title": "Decontamination & Masking", "description": "Thorough wash, claying, and taping of sensitive rubber trims and emblems." },
+      { "title": "Micron Mapping", "description": "Measuring clearcoat thickness on every panel ensures completely safe polishing." },
+      { "title": "Multi-Stage Machine Polishing", "description": "Progressive pad and compound pairing removes defects and maximizes depth." },
+      { "title": "Hex-Light Verification", "description": "Panels are stripped with IPA and inspected under multi-Kelvin LED lamps before sealing." }
+    ],
+    "benefits": [
+      "Eliminates spiderweb swirls visible under direct sunlight and streetlights",
+      "Dramatically increases color saturation on black, red, and metallic finishes",
+      "Boosts resale value and restores showroom pride"
+    ],
+    "conditions": [
+      "Deep scratches that catch a fingernail down to primer cannot be polished out safely.",
+      "Requires overnight stay at our Carsberg studio for optimal finish."
+    ],
+    "faqs": [
+      { "question": "Is machine polishing safe for my car's clearcoat?", "answer": "Yes. We measure every panel with a paint depth gauge and remove only 2–4 microns of damaged clearcoat." }
+    ]
+  },
+  {
+    "id": "srv-006",
+    "category": "Exterior Detailing",
+    "name": "Heavy Paint Restoration & Wet Sanding",
+    "slug": "heavy-paint-restoration-wet-sanding",
+    "shortDescription": "Bespoke multi-stage correction for oxidized paint, severe orange peel, overspray, or neglected collector vehicles.",
+    "description": "When factory or repainted panels suffer from severe clearcoat oxidation, paint overspray, deep water-spot etching, or heavy texture, our lead specialist evaluates each panel individually to craft a safe restoration plan.",
+    "images": [
+      "/src/assets/images/before_paint_swirls_1795794197134.jpg",
+      "/src/assets/images/service_paint_correction_1795794199595.jpg"
+    ],
+    "priceFrom": null,
+    "priceBySize": null,
+    "requiresInspection": true,
+    "duration": "2–3 days",
+    "isActive": true,
+    "isFeatured": false,
+    "tier": "Signature",
+    "included": [
+      "Comprehensive panel-by-panel ultrasonic clearcoat depth audit",
+      "Targeted 2000–3000 grit micro wet-sanding where clearcoat permits",
+      "3-stage heavy cut, medium refine, and mirror jewelling polish",
+      "Headlight and tail-lamp optical restoration",
+      "High-durability SiO2 paint sealant finish"
+    ],
+    "process": [
+      { "title": "In-Studio Paint Audit", "description": "Free physical inspection under calibrated swirl-finder lamps before quoting." },
+      { "title": "Defect Leveling", "description": "Controlled sanding and wool-pad compounding eliminate heavy oxidation and texture." },
+      { "title": "Optical Refinement", "description": "Multi-step foam polishing restores crystal clarity without holograms." },
+      { "title": "Final Seal & Sign-Off", "description": "Walkaround inspection with owner under indoor and natural daylight." }
+    ],
+    "benefits": [
+      "Rescues dull or repainted finishes without an expensive body-shop repaint",
+      "Tailored strictly to your vehicle's remaining clearcoat safety margin"
+    ],
+    "conditions": [
+      "Physical inspection at CARSBERG Studio is mandatory prior to pricing confirmation.",
+      "Panels with clearcoat failure or peeling cannot be wet-sanded."
+    ],
+    "faqs": [
+      { "question": "Why is this priced only after inspection?", "answer": "Every heavily weathered or repainted car has different clearcoat thickness and defect depth. Inspecting first guarantees honest pricing and safe expectations." }
+    ]
+  },
+  {
+    "id": "srv-007",
+    "category": "Ceramic Coating",
+    "name": "9H Ceramic Coating – 3-Year Pro",
+    "slug": "9h-ceramic-coating-3-year",
+    "shortDescription": "Single-stage gloss enhancement paired with 2 layers of 9H SiO2 ceramic coating for extreme gloss and hydrophobicity.",
+    "description": "Our popular long-term paint shield for daily drivers in Mysuru. Bonds covalently to your clearcoat to create a glass-like barrier against UV fading, bird droppings, hard water, and mud, making weekly washes effortless.",
+    "images": [
+      "/src/assets/images/service_ceramic_coating_1795794193058.jpg",
+      "/src/assets/images/hero_carsberg_studio_1795794192849.jpg"
+    ],
+    "priceFrom": null,
+    "priceBySize": null,
+    "requiresInspection": true,
+    "duration": "2–3 days",
+    "isActive": true,
+    "isFeatured": true,
+    "warranty": "3 Years Studio Warranty",
+    "tier": "Premium",
+    "included": [
+      "Complete wash, iron fallout removal, and clay decontamination",
+      "1-stage gloss refinement polish to prep bare clearcoat",
+      "2 layers of 9H SiO2 Ceramic Coating across all painted panels",
+      "1 layer hydrophobic top-coat for slick water beading",
+      "Windshield rain-repellent coating + trim ceramic darkening",
+      "2 complimentary annual maintenance top-up inspections"
+    ],
+    "process": [
+      { "title": "Deep Prep & Decontamination", "description": "Full chemical and mechanical cleansing removes every trace of road film." },
+      { "title": "Gloss Polishing", "description": "Refines paint clarity so maximum depth is locked permanently beneath the coating." },
+      { "title": "Dual-Layer 9H Application", "description": "Applied panel-by-panel inside our dust-controlled detailing & coating area." },
+      { "title": "Infrared Curing", "description": "IR curing lamps cross-link the ceramic matrix before final studio light check." }
+    ],
+    "benefits": [
+      "Intense candy-gloss depth that elevates factory paintwork",
+      "Self-cleaning lotus effect repels rainwater and monsoon muck",
+      "Blocks harsh UV rays and slows clearcoat oxidation"
+    ],
+    "conditions": [
+      "Price confirmed transparently after in-studio clearcoat and panel inspection.",
+      "Avoid washing the car for 7 days after delivery while full chemical curing completes.",
+      "Annual inspection visit at CARSBERG keeps the 3-year warranty active."
+    ],
+    "faqs": [
+      { "question": "Does ceramic coating make my car scratch-proof?", "answer": "Ceramic coating resists micro-swirls and chemical etching, but for stone-chip and deep scratch impact protection we recommend PPF." },
+      { "question": "How long do I need to leave my car?", "answer": "Plan for 2–3 days in-studio—Day 1 for prep and paint correction, followed by ceramic layering and controlled curing." }
+    ]
+  },
+  {
+    "id": "srv-008",
+    "category": "Ceramic Coating",
+    "name": "Graphene-Ceramic Flagship – 5-Year Reserve",
+    "slug": "graphene-ceramic-5-year-reserve",
+    "shortDescription": "2-stage paint correction, triple-layer graphene-infused ceramic coating, plus alloy wheel and full glass ceramic package.",
+    "description": "Engineered for dark-colored vehicles and enthusiasts seeking unmatched slickness, reduced water-spotting under hot sun, and multi-year durability across paint, alloys, headlights, and glass.",
+    "images": [
+      "/src/assets/images/graphene_water_beading_1795804934693.jpg",
+      "/src/assets/images/service_ceramic_coating_1795794193058.jpg"
+    ],
+    "priceFrom": null,
+    "priceBySize": null,
+    "requiresInspection": true,
+    "duration": "2.5–3 days",
+    "isActive": true,
+    "isFeatured": false,
+    "warranty": "5 Years Studio Warranty",
+    "tier": "Signature",
+    "included": [
+      "Full 2-stage paint correction to achieve up to 90% defect removal",
+      "3 layers of Graphene-Oxide 10H Ceramic Coating on body panels",
+      "High-temp ceramic coating on all 4 alloy wheel faces",
+      "Full exterior glass hydrophobic coating",
+      "Unpainted matte plastics and piano-black pillars coated",
+      "Annual studio maintenance recharge plan (Years 1–4)"
+    ],
+    "process": [
+      { "title": "Surface Purification", "description": "Multi-stage wash, iron decon, tar extraction, and claying." },
+      { "title": "2-Stage Correction", "description": "Compound and jewelling stages create a flawless dark mirror surface." },
+      { "title": "Graphene Matrix Layering", "description": "Three calibrated coats deliver lower surface heat retention and sharper water contact angles." },
+      { "title": "Alloys, Glass & IR Cure", "description": "Complete exterior protection finalized with infrared baking." }
+    ],
+    "benefits": [
+      "Significantly lowers hard-water spotting compared to traditional coatings",
+      "Deepest wet-look finish available for black, blue, and metallic cars",
+      "Complete wheel and glass protection bundled in one seamless package"
+    ],
+    "conditions": [
+      "Quoted transparently after an in-studio vehicle inspection.",
+      "Requires 2.5–3 days in-studio for multi-stage polishing and curing.",
+      "Follow pH-neutral wash protocol to preserve 5-year warranty."
+    ],
+    "faqs": [
+      { "question": "What is the real difference between 9H Ceramic and Graphene-Ceramic?", "answer": "Graphene-oxide reinforcement lowers surface heat retention, reduces water-spot mineral bonding, and increases slickness and durability." }
+    ]
+  },
+  {
+    "id": "srv-009",
+    "category": "Paint Protection",
+    "name": "Full-Body Self-Healing TPU PPF",
+    "slug": "full-body-self-healing-ppf",
+    "shortDescription": "8-mil optically clear or stealth matte aliphatic TPU film with heat-activated self-healing and wrapped edges.",
+    "description": "The ultimate physical armor against highway gravel, bumper scuffs, key scratches, and aggressive two-wheeler grazes. Installed inside our dust-controlled studio with minimal seams and tucked edges—quoted transparently after inspecting your car's body geometry.",
+    "images": [
+      "/src/assets/images/service_paint_protection_1795794194068.jpg",
+      "/src/assets/images/stealth_matte_ppf_1795804935672.jpg"
+    ],
+    "priceFrom": null,
+    "priceBySize": null,
+    "requiresInspection": true,
+    "duration": "4–5 days",
+    "isActive": true,
+    "isFeatured": true,
+    "warranty": "Up to 7 Years Warranty",
+    "tier": "Signature",
+    "included": [
+      "Full decontamination wash and preparatory single-stage paint polish",
+      "190–210 micron Aliphatic TPU self-healing film (Gloss or Stealth Matte)",
+      "Custom wrapped edges wherever panel geometry permits",
+      "Dedicated headlight, mirror cap, and piano-black B-pillar protection",
+      "14-day complimentary post-install edge check and wash"
+    ],
+    "process": [
+      { "title": "Physical Assessment & Film Choice", "description": "Inspect paint condition, discuss gloss vs matte TPU grades, and finalize custom quote." },
+      { "title": "Decontamination & Paint Prep", "description": "Spotless prep ensures zero trapped dust specs under the transparent film." },
+      { "title": "Precision Installation", "description": "Trained PPF technicians lay, stretch, squeegee, and wrap edges panel-by-panel." },
+      { "title": "24-Hour Settling & QC", "description": "Post-heating edge lock and high-lumen inspection before handover." }
+    ],
+    "benefits": [
+      "Absorbs stone chips, highway debris, and parking lot rubs without harming factory paint",
+      "Light swirls vanish automatically under Mysuru sunlight or warm water",
+      "Non-yellowing aliphatic TPU backed by warranty card"
+    ],
+    "conditions": [
+      "Pricing varies by car dimensions, bumper complexity, and chosen TPU grade (5-yr vs 7-yr vs Matte).",
+      "Repainted panels must be fully cured for at least 30 days prior to PPF installation."
+    ],
+    "faqs": [
+      { "question": "Why is PPF priced after inspection?", "answer": "Panel complexity, vents, spoilers, and whether any panels were repainted affect film consumption and installation hours. A 10-minute check at our Carsberg studio lets us give an exact, all-inclusive quote." },
+      { "question": "Can PPF be removed safely years later?", "answer": "Yes. Genuine aliphatic TPU peels cleanly off factory paint without leaving adhesive damage." }
+    ]
+  },
+  {
+    "id": "srv-010",
+    "category": "Paint Protection",
+    "name": "Front Impact & High-Wear PPF Package",
+    "slug": "front-impact-ppf-package",
+    "shortDescription": "Targeted self-healing TPU film for front bumper, bonnet, fenders, headlights, mirrors, and door cups.",
+    "description": "Smart armor where 80% of stone chips and traffic nicks happen. Ideal for highway cruisers travelling frequently along the Mysuru–Bengaluru Expressway who want heavy impact defense paired with ceramic coating on the remaining panels.",
+    "images": [
+      "/src/assets/images/stealth_matte_ppf_1795804935672.jpg",
+      "/src/assets/images/service_paint_protection_1795794194068.jpg"
+    ],
+    "priceFrom": null,
+    "priceBySize": null,
+    "requiresInspection": true,
+    "duration": "2 days",
+    "isActive": true,
+    "isFeatured": false,
+    "warranty": "5 Years Anti-Yellowing Warranty",
+    "tier": "Premium",
+    "included": [
+      "Full front bumper and full bonnet coverage",
+      "Left and right front fenders + ORVM mirror caps",
+      "Headlamp lenses and fog lamps",
+      "Door handle cups and door edge guards",
+      "14-day complimentary edge inspection wash"
+    ],
+    "process": [
+      { "title": "Inspection & Measurement", "description": "Review bumper sensors, grilles, and paint condition for seamless installation." },
+      { "title": "Front-End Polish", "description": "Enhances gloss on front panels before laying film." },
+      { "title": "TPU Film Wrapping", "description": "Precision fitment with tucked seams along bonnet and fender lines." },
+      { "title": "Post-Heat & Verification", "description": "Ensures edge adhesion and optical match with adjacent panels." }
+    ],
+    "benefits": [
+      "Protects the highest-impact zones on Mysuru–Bengaluru highway drives",
+      "Fraction of the cost of full-body PPF while guarding vulnerable areas",
+      "Pairs seamlessly with our 3-Year 9H Ceramic Coating on remaining panels"
+    ],
+    "conditions": [
+      "Quote confirmed after verifying bumper design and vehicle class at our Carsberg studio.",
+      "Avoid high-pressure water jets directly on film edges during washes."
+    ],
+    "faqs": [
+      { "question": "Will the front look different from the uncoated doors?", "answer": "No. High-clarity gloss TPU matches factory clearcoat optics seamlessly, especially when paired with ceramic coating on the rest of the body." }
+    ]
+  },
+  {
+    "id": "srv-011",
+    "category": "Maintenance",
+    "name": "Ceramic & PPF Annual Maintenance Top-Up",
+    "slug": "ceramic-ppf-maintenance-topup",
+    "shortDescription": "Decon wash, mineral spot neutralization, coating/PPF inspection, and SiO2 hydrophobic booster recharge.",
+    "description": "Keep your ceramic coating or PPF performing like Day 1. Over months of monsoon minerals and city dust, hydrophobic layers can get masked by traffic film—this specialized maintenance unclogs the surface and rejuvenates beading.",
+    "images": [
+      "/src/assets/images/ceramic_maintenance_bay_1795804938218.jpg",
+      "/src/assets/images/graphene_water_beading_1795804934693.jpg"
+    ],
+    "priceFrom": null,
+    "priceBySize": null,
+    "requiresInspection": true,
+    "duration": "3 hours",
+    "isActive": true,
+    "isFeatured": true,
+    "tier": "Essential",
+    "included": [
+      "Acidic & alkaline traffic-film decon wash (coating safe)",
+      "Light mineral water-spot neutralization",
+      "PPF edge check and adhesive seal touch-up (if applicable)",
+      "Concentrated SiO2 ceramic booster reload coat",
+      "Interior quick refresh and glass hydrophobic top-up"
+    ],
+    "process": [
+      { "title": "Coating Health Check", "description": "Water-behavior test identifies panels needing mineral unclogging." },
+      { "title": "Safe Decon Wash", "description": "Specialized wash strips traffic film without abrading the base ceramic." },
+      { "title": "SiO2 Booster Application", "description": "Restores slick tactile feel and tight water-beading angles." },
+      { "title": "Warranty Log Update", "description": "Updates your CARSBERG studio care record." }
+    ],
+    "benefits": [
+      "Revives hydrophobic sheeting and deep gloss in a single afternoon",
+      "Prevents mineral buildup from dulling coated finishes",
+      "Open to cars coated at CARSBERG or other studios"
+    ],
+    "conditions": [
+      "Priced transparently after checking existing coating or PPF condition at our Carsberg studio.",
+      "Recommended every 6–12 months for coated or PPF-protected vehicles."
+    ],
+    "faqs": [
+      { "question": "Can I book this if my ceramic coating was done elsewhere?", "answer": "Absolutely. We test your existing coating and recharge its hydrophobic top layer safely." }
+    ]
+  }
+]

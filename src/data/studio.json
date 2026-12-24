@@ -1,0 +1,161 @@
+{
+  "brandName": "CARSBERG",
+  "fullName": "CARSBERG – The Car Detailing Studio",
+  "tagline": "Precision paint protection, ceramic coating, and automotive restoration in Srirampura, Mysuru.",
+  "established": "02 September 2025",
+  "city": "Mysuru",
+  "state": "Karnataka",
+  "country": "India",
+  "contact": {
+    "phoneDisplay": "+91 7996660878 / 7996660887",
+    "phoneHref": "tel:+917996660878",
+    "phoneContacts": [
+      {
+        "name": "Karthik Yarashi",
+        "role": "Founder / Investor",
+        "display": "+91 7996660878",
+        "href": "tel:+917996660878"
+      },
+      {
+        "name": "Ravindra Jeevan",
+        "role": "Co-founder / Chief Operating Officer",
+        "display": "+91 7996660887",
+        "href": "tel:+917996660887"
+      }
+    ],
+    "whatsappDigits": "917996660878",
+    "whatsappDisplay": "+91 7996660878",
+    "email": "carsberg.mys@gmail.com",
+    "addressLine1": "No 56/1, HD Kote Road, SH 33, Fort Mohalla",
+    "addressLine2": "near Nachanahalli, behind HP Petrol Bunk, Sriramapura, Extension, Mysuru, Karnataka 570034",
+    "landmark": "Behind HP Petrol Bunk, near Nachanahalli",
+    "directionsUrl": "https://www.google.com/maps/search/?api=1&query=No+56%2F1,+HD+Kote+Road,+SH+33,+Fort+Mohalla,+near+Nachanahalli,+behind+HP+Petrol+Bunk,+Sriramapura,+Extension,+Mysuru,+Karnataka+570034",
+    "mapEmbedUrl": "https://www.google.com/maps?q=No+56%2F1,+HD+Kote+Road,+SH+33,+Fort+Mohalla,+near+Nachanahalli,+behind+HP+Petrol+Bunk,+Sriramapura,+Extension,+Mysuru,+Karnataka+570034&output=embed"
+  },
+  "hours": [
+    { "days": "Monday – Saturday", "time": "09:30 AM – 08:00 PM" },
+    { "days": "Sunday", "time": "10:00 AM – 06:00 PM" },
+    { "days": "Public Holidays", "time": "By Prior Appointment" }
+  ],
+  "socials": {
+    "instagram": "https://www.instagram.com/carsberg_mysuru",
+    "instagramHandle": "@carsberg_mysuru",
+    "googleReviews": "https://www.google.com/maps/search/?api=1&query=CARSBERG+Srirampura+Mysuru"
+  },
+  "stats": [
+    { "value": "Sept 2025", "label": "Established in Mysuru", "context": "Founded 02 September 2025" },
+    { "value": "~2,400 sq. ft.", "label": "Studio Facility", "context": "4 vehicle bays + customer lounge" },
+    { "value": "5 / 5", "label": "Google Rating", "context": "Google verified customer reviews" },
+    { "value": "3", "label": "Specialized Services", "context": "Dedicated dust-free bays" }
+  ],
+  "whyUs": [
+    {
+      "id": "products",
+      "index": "01",
+      "title": "Selected Studio-Grade Chemistry",
+      "description": "We use selected premium formulations, pH-balanced washes, and ShineMate professional equipment calibrated for Indian heat and monsoon conditions."
+    },
+    {
+      "id": "detailers",
+      "index": "02",
+      "title": "Founders-Led Inspection Discipline",
+      "description": "With 7+ years of hands-on automotive inspection and detailing experience, we measure surface condition carefully before any machine work begins."
+    },
+    {
+      "id": "pricing",
+      "index": "03",
+      "title": "Honest, Size-Wise Pricing",
+      "description": "Clear upfront pricing across Hatchback, Sedan, SUV, and Luxury tiers. For ceramic coating, PPF, or heavy paint restoration, we inspect in person before quoting."
+    },
+    {
+      "id": "handling",
+      "index": "04",
+      "title": "Structured 4-Bay Studio Care",
+      "description": "Dedicated detailing and ceramic coating area, washing facility, fresh 600 GSM microfibers per car, and climate-minded indoor vehicle storage."
+    }
+  ],
+  "howItWorks": [
+    {
+      "step": "01",
+      "title": "Choose Service",
+      "description": "Browse treatments by category and compare transparent pricing or inspection requirements for your vehicle size."
+    },
+    {
+      "step": "02",
+      "title": "Contact Us",
+      "description": "Tap Book via WhatsApp or request an inspection quote to lock your preferred bay slot."
+    },
+    {
+      "step": "03",
+      "title": "Drop Your Car",
+      "description": "Bring your vehicle to our Carsberg studio for a documented 12-point paint and cabin check."
+    },
+    {
+      "step": "04",
+      "title": "Drive Away Shining",
+      "description": "Inspect the finish under our studio lights and leave with an aftercare guide."
+    }
+  ],
+  "partners": [
+    { "name": "ShineMate", "role": "Professional Polishing & Detailing Equipment" },
+    { "name": "9H & Graphene Systems", "role": "Studio Ceramic Protection" },
+    { "name": "Aliphatic TPU Film", "role": "Self-Healing Paint Protection" },
+    { "name": "pH-Neutral Wash Care", "role": "Safe Multi-Stage Foam Chemistry" },
+    { "name": "Dry-Steam & Extraction", "role": "Deep Interior Sanitization" },
+    { "name": "600 GSM Microfiber", "role": "Edgeless Wash & Buffing Textiles" }
+  ],
+  "team": [
+    {
+      "name": "Karthik Yarashi",
+      "role": "Founder / Investor",
+      "education": "MBA in Finance",
+      "background": "Two years of corporate experience in Digital Marketing.",
+      "skills": "Graphic design and digital marketing",
+      "experience": "3+ years experience · Business management, digital marketing, accounts & customer communication",
+      "summary": "At CARSBERG, Karthik's areas of operation include business management, digital marketing, accounts management and customer communication. He is also involved in operations when required."
+    },
+    {
+      "name": "Ravindra Jeevan",
+      "role": "Co-founder / Chief Operating Officer",
+      "education": "Bachelor of Commerce (B.Com)",
+      "background": "Fleet Manager at Zoomcar, PDI Inspector and Pre-owned Car Evaluator.",
+      "skills": "Detailing, vehicle inspection and quality control",
+      "experience": "7+ years automotive experience · Detailing, vehicle inspection, quality control & operations",
+      "summary": "At CARSBERG, Ravindra's responsibilities include detailing, vehicle inspection, quality control and customer relations, alongside automotive operations."
+    }
+  ],
+  "studioPhotos": [
+    {
+      "id": "zone-coating",
+      "code": "ZONE 01",
+      "metric": "1 Area",
+      "title": "Dedicated Detailing & Ceramic Coating Area",
+      "caption": "Enclosed bay dedicated to paint correction, multi-layer 9H ceramic & graphene application, and PPF alignment.",
+      "alt": "Dedicated detailing and ceramic coating area concept graphic for CARSBERG Mysuru"
+    },
+    {
+      "id": "zone-wash",
+      "code": "ZONE 02",
+      "metric": "1 Facility",
+      "title": "Dedicated Washing Facility",
+      "caption": "Structured wet zone equipped for pH-neutral snow-foam dwells, 3-step manual pressure washes, and touchless air drying.",
+      "alt": "Washing facility concept graphic for CARSBERG Mysuru"
+    },
+    {
+      "id": "zone-bays",
+      "code": "ZONE 03",
+      "metric": "4 Bays",
+      "title": "Four-Bay Vehicle Workspace (~2,400 sq. ft.)",
+      "caption": "Purpose-organized across roughly 2,400 sq. ft. using ShineMate professional equipment for unhurried inspection and finishing.",
+      "alt": "Four vehicle bays architectural floorplan graphic for CARSBERG Mysuru"
+    },
+    {
+      "id": "zone-lounge",
+      "code": "ZONE 04",
+      "metric": "2 Stores + 1 Lounge",
+      "title": "Car Accessories Stores & Customer Waiting Lounge",
+      "caption": "Two accessories counters plus a calm waiting lounge where owners discuss progress and quality checks directly with the founders.",
+      "alt": "Car accessories stores and customer lounge concept graphic for CARSBERG Mysuru"
+    }
+  ]
+}

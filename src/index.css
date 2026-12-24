@@ -1,0 +1,197 @@
+@import "tailwindcss";
+@custom-variant dark (&:where(.dark, .dark *));
+
+:root {
+  /* CARSBERG Brand Tokens */
+  --color-bg-dark: #0B0D10;
+  --color-surface: #121716;
+  --color-surface-elevated: #18201E;
+  --color-text: #F2F4F7;
+  --color-muted: #9BA3B0;
+  --color-accent: #1B897E;
+  --color-accent-hover: #157168;
+  --color-accent-deep: #255D3A;
+  --color-accent-forest: #1D6E45;
+  --color-accent-mint: #C9E5D9;
+  --color-accent-sage: #8CB7AE;
+  --color-accent-orange: #E68D33;
+  --color-accent-2: #EDB635;
+  --color-success: #1D6E45;
+  --color-warning: #E68D33;
+  --color-danger: #DC2626;
+  --radius-card: 12px;
+  --radius-control: 8px;
+
+  /* Dynamic Interior Cabin Ambient LED Strip Token (shifts smoothly with Drive Mode) */
+  --cabin-ambient: #1B897E;
+  --cabin-ambient-soft: rgba(27, 137, 126, 0.25);
+
+  /* shadcn/ui semantic variables mapped to CARSBERG dark studio palette */
+  --background: #0B0D10;
+  --foreground: #F2F4F7;
+  --card: #121716;
+  --card-foreground: #F2F4F7;
+  --popover: #151C1A;
+  --popover-foreground: #F2F4F7;
+  --primary: #1B897E;
+  --primary-foreground: #FFFFFF;
+  --secondary: #1A2321;
+  --secondary-foreground: #F2F4F7;
+  --muted: #161D1B;
+  --muted-foreground: #9BA3B0;
+  --accent: #1E2825;
+  --accent-foreground: #F2F4F7;
+  --destructive: #DC2626;
+  --destructive-foreground: #FFFFFF;
+  --border: rgba(201, 229, 217, 0.11);
+  --input: rgba(201, 229, 217, 0.16);
+  --ring: #1B897E;
+}
+
+@layer base {
+  html {
+    scroll-behavior: smooth;
+    font-family: 'Plus Jakarta Sans', -apple-system, BlinkMacSystemFont, sans-serif;
+    background-color: var(--color-bg-dark);
+    color: var(--color-text);
+  }
+
+  h1, h2, h3, h4, .font-display {
+    font-family: 'Montserrat', -apple-system, BlinkMacSystemFont, sans-serif;
+    letter-spacing: -0.02em;
+  }
+
+  .font-mono-num {
+    font-family: 'JetBrains Mono', ui-monospace, SFMono-Regular, monospace;
+    font-variant-numeric: tabular-nums;
+  }
+
+  *:focus-visible {
+    outline: 2px solid var(--color-accent);
+    outline-offset: 2px;
+  }
+}
+
+/* Subtle carbon-weave texture for automotive door panels & console housings */
+.carbon-weave {
+  background-color: #0D1210;
+  background-image:
+    linear-gradient(45deg, rgba(201, 229, 217, 0.025) 25%, transparent 25%, transparent 75%, rgba(201, 229, 217, 0.025) 75%),
+    linear-gradient(45deg, rgba(201, 229, 217, 0.025) 25%, transparent 25%, transparent 75%, rgba(201, 229, 217, 0.025) 75%);
+  background-size: 12px 12px;
+  background-position: 0 0, 6px 6px;
+}
+
+/* Cabin ambient interior LED light fiber */
+.ambient-led-line {
+  background: linear-gradient(
+    90deg,
+    transparent 0%,
+    var(--cabin-ambient) 22%,
+    var(--cabin-ambient) 78%,
+    transparent 100%
+  );
+  box-shadow: 0 0 14px var(--cabin-ambient-soft);
+  transition: background 0.35s ease, box-shadow 0.35s ease;
+}
+
+/* Rear full-width automotive LED studio signature blade */
+.taillight-blade {
+  background: linear-gradient(
+    90deg,
+    transparent 0%,
+    rgba(27, 137, 126, 0.35) 14%,
+    #1B897E 38%,
+    #8CB7AE 50%,
+    #1B897E 62%,
+    rgba(27, 137, 126, 0.35) 86%,
+    transparent 100%
+  );
+  box-shadow: 0 0 22px rgba(27, 137, 126, 0.45);
+}
+
+/* Glossy clear-coat metallic sheen sweep on hover */
+.clearcoat-sheen {
+  position: relative;
+  overflow: hidden;
+}
+
+.clearcoat-sheen::after {
+  content: "";
+  position: absolute;
+  inset: 0;
+  transform: translateX(-120%) skewX(-18deg);
+  background: linear-gradient(
+    90deg,
+    transparent 0%,
+    rgba(201, 229, 217, 0.16) 50%,
+    transparent 100%
+  );
+  transition: transform 0.65s cubic-bezier(0.16, 1, 0.3, 1);
+  pointer-events: none;
+}
+
+.clearcoat-sheen:hover::after {
+  transform: translateX(120%) skewX(-18deg);
+}
+
+/* Subtle translucent gloss surface so the 3D car shines cleanly behind foreground cards */
+.surface-gloss {
+  background: linear-gradient(180deg, rgba(20, 30, 27, 0.74) 0%, rgba(13, 18, 16, 0.82) 100%);
+  border: 1px solid rgba(201, 229, 217, 0.14);
+}
+
+.surface-gloss-gold {
+  background: linear-gradient(180deg, rgba(237, 182, 53, 0.14) 0%, rgba(16, 22, 20, 0.82) 48%);
+  border: 1px solid rgba(237, 182, 53, 0.36);
+}
+
+/* Custom Ant Design dark overrides to harmonize with CARSBERG surfaces */
+.ant-modal .ant-modal-content {
+  background-color: #121716 !important;
+  border: 1px solid rgba(201, 229, 217, 0.12);
+  border-radius: 12px !important;
+  box-shadow: 0 24px 60px rgba(0, 0, 0, 0.65) !important;
+}
+
+.ant-modal .ant-modal-header {
+  background-color: transparent !important;
+  border-bottom: 1px solid rgba(201, 229, 217, 0.08);
+  padding-bottom: 14px;
+  margin-bottom: 16px;
+}
+
+.ant-drawer .ant-drawer-content {
+  background-color: #0D1210 !important;
+}
+
+.ant-drawer .ant-drawer-header {
+  border-bottom: 1px solid rgba(201, 229, 217, 0.08);
+}
+
+.ant-picker {
+  background-color: #101513 !important;
+  border-color: rgba(201, 229, 217, 0.16) !important;
+  color: #F2F4F7 !important;
+  border-radius: 8px !important;
+}
+
+.ant-picker:hover,
+.ant-picker-focused {
+  border-color: #1B897E !important;
+}
+
+.ant-steps .ant-steps-item-title {
+  font-family: 'Montserrat', sans-serif !important;
+  font-weight: 600 !important;
+}
+
+/* Respect reduced motion globally */
+@media (prefers-reduced-motion: reduce) {
+  *, *::before, *::after {
+    animation-duration: 0.01ms !important;
+    animation-iteration-count: 1 !important;
+    transition-duration: 0.01ms !important;
+    scroll-behavior: auto !important;
+  }
+}

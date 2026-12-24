@@ -1,0 +1,8 @@
+{
+  "name": "Remix CARSBERG – The Car Detailing Studio",
+  "description": "Premium car detailing studio in Srirampura, Mysuru offering ceramic coating, paint protection film (PPF), interior and exterior detailing, foam wash, and car-care products.",
+  "requestFramePermissions": [],
+  "majorCapabilities": [
+    "MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"
+  ]
+}
